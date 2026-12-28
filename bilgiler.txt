@@ -29,3 +29,22 @@
 [Bilim] İnsan vücudundaki en güçlü ve en uzun kemik uyluk kemiğidir.
 [Bilim] Güneş Sistemi'ndeki en sıcak gezegen, yoğun sera gazları nedeniyle Venüs'tür.
 [Bilim] Su, artı 4 santigrat derece sıcaklıkta en yüksek yoğunluğa ulaşır.
+[Tarih] Lidyalılar, tarihte madeni parayı ilk basan ve ticarette kullanan uygarlıktır.
+[Tarih] MÖ 1258 yılında Mısır ve Hititler arasında imzalanan Kadeş Antlaşması, tarihin bilinen ilk yazılı barış antlaşmasıdır.
+[Tarih] Osmanlı Devleti'nde ilk matbaa, Lale Devri'nde 1727 yılında İbrahim Müteferrika tarafından kurulmuştur.
+[Tarih] Roma İmparatorluğu, MS 395 yılında Theodosius'un ölümü üzerine kalıcı olarak Doğu ve Batı şeklinde ikiye ayrılmıştır.
+[İngilizce] Ubiquitous (sıfat): Her yerde birden bulunan, yaygın.
+[İngilizce] Ephemeral (sıfat): Kısa ömürlü, geçici.
+[İngilizce] Resilient (sıfat): Zorluklara karşı dirençli, kendini çabuk toparlayan.
+[Genel Kültür] Dünyanın en derin noktası, Pasifik Okyanusu'nda yaklaşık 11.000 metre derinliğe ulaşan Mariana Çukuru'dur.
+[Genel Kültür] UNESCO Dünya Mirası Listesi'ne Türkiye'den dahil edilen ilk kültürel varlık Divriği Ulu Camii ve Darüşşifası'dır.
+[Genel Kültür] Yüzölçümü bakımından dünyanın en büyük gölü, tuzlu su kütlesine sahip Hazar Gölü'dür.
+[Genel Kültür] Norveç, dünyada güneşin gece yarısı dahi batmadığı "Gece Yarısı Güneşi" ülkesi olarak bilinir.
+[KPSS] Anayasa Mahkemesi 15 üyeden oluşur ve üyelerin görev süresi 12 yıldır.
+[KPSS] Türkiye'de Yüksek Seçim Kurulu (YSK) kararlarına karşı başka bir yargı merciine başvurulamaz.
+[KPSS] İslamiyet öncesi Türk devletlerinde hükümdar çocuklarına tigin, onların eğitiminden sorumlu kişilere ise ataman denir.
+[KPSS] TBMM'de bir kanunun kabul edilebilmesi için gereken karar yetersayısı hiçbir durumda 151 milletvekilinden az olamaz.
+[Bilim] Güneş Sistemi'nin en yüksek volkanik dağı, Mars gezegeninde bulunan 21 kilometre yüksekliğindeki Olympus Mons'tur.
+[Bilim] İnsan vücudundaki en uzun ve en güçlü kemik, bacakta yer alan uyluk (femur) kemiğidir.
+[Bilim] DNA'nın çift sarmal yapısı, 1953 yılında James Watson ve Francis Crick tarafından keşfedilmiştir.
+[Bilim] Işığın boşluktaki yayılma hızı saniyede yaklaşık 300.000 kilometredir.
