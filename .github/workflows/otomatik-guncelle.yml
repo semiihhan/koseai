@@ -1,0 +1,35 @@
+name: KoseAI Bilgi Guncelleyici
+
+on:
+  schedule:
+    # Her gün Türkiye saatiyle 09:00 ve 21:00'de çalışır (UTC 06:00 ve 18:00)
+    - cron: "0 6,18 * * *"
+  workflow_dispatch: # İstediğinde elle tetikleyebilmek için
+
+permissions:
+  contents: write
+
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repoyu indir
+        uses: actions/checkout@v4
+
+      - name: Python kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Yeni bilgileri uret
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python guncelle.py
+
+      - name: Degisiklikleri GitHub'a kaydet
+        run: |
+          git config user.name "KoseAI Bot"
+          git config user.email "bot@koseai.local"
+          git add bilgiler.txt
+          git diff --cached --quiet || git commit -m "Otomatik yeni bilgiler eklendi"
+          git push
