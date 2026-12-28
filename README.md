@@ -1,36 +1,41 @@
-\# 🧠 KöşeAI (KoseAI)
+<p align="center">
+  <img src="./resimler/banner.png" alt="KöşeAI Tanıtım Kapağı" width="100%">
+</p>
 
+# KöşeAI
 
+Windows masaüstü ve iPhone için otomatik güncellenen bilgi aracı. Yapay zeka (Gemini) tarafından **GitHub Actions** üzerinden düzenli olarak üretilen Tarih, İngilizce, Genel Kültür, KPSS ve Bilim bilgilerini tek tıkla gösterir.
 
-Masaüstünün köşesinde her zaman üstte duran, \*\*sağlayıcı bağımsız (BYOK)\*\*, oyunlaştırılmış (XP, seviye, seri) açık kaynak bilgi ve quiz asistanı.
+## Neden KöşeAI?
+![Neden KöşeAI](./resimler/ozellikler.png)
 
+## Bilgi Kategorileri
+![Bilgi Kategorileri](./resimler/kategoriler.png)
 
+## Nasıl Çalışır?
+![Nasıl Çalışır](./resimler/nasil-calisir.png)
 
-\## ✨ Öne Çıkanlar
+- **Bilgi Havuzu:** Tüm bilgiler bu repodaki [`bilgiler.txt`](./bilgiler.txt) dosyasında tutulur.
+- **Otomatik Güncelleme:** GitHub Actions (`.github/workflows/otomatik-guncelle.yml`) her gün Türkiye saatiyle **09:00** ve **21:00**'de `guncelle.py` betiğini çalıştırır, yeni bilgiler üretip otomatik olarak `bilgiler.txt` dosyasına ekler.
+- **Canlı Veri:** iPhone kestirmesi doğrudan güncel `bilgiler.txt` dosyasından rastgele bir satır çekip bildirim olarak gösterir.
 
-\- \*\*Sıfır Kurulum:\*\* Ekstra kütüphane (`pip install`) gerektirmez. Python 3.x ile doğrudan çalışır.
+## Kurulum ve Kullanım
 
-\- \*\*İstediğin AI'ı Bağla:\*\* Sağ üstteki `⚙` ayarlar menüsünden \*\*Gemini\*\*, \*\*Groq\*\*, \*\*OpenRouter\*\* veya \*\*Ollama / Custom OpenAI uyumlu\*\* herhangi bir ücretsiz modeli saniyeler içinde seçebilirsin.
+### Windows (Masaüstü Uygulaması)
+![Windows Kurulum Rehberi](./resimler/windows-kurulum.png)
 
-\- \*\*Çevrimdışı Mod:\*\* API anahtarı girmesen veya kota dolsa bile dahili yerel bilgi havuzundan çalışmaya devam eder.
+1. [Releases](https://github.com/semiihhan/koseai/releases) sayfasına git.
+2. **`KoseAI.exe`** dosyasını indirip çalıştır. Kurulum veya Python gerektirmez.
 
-\- \*\*Oyunlaştırma:\*\* XP, seviye ve günlük okuma serisi (`bilgi\_ilerleme.json`).
+### iPhone (Tek Tıkla Bildirim Kestirmesi)
+![iPhone Kurulum Rehberi](./resimler/iphone-kurulum.png)
 
+1. iPhone'undan şu bağlantıya tıkla: **[KöşeAI Bilgi Kestirmesini Ekle](https://www.icloud.com/shortcuts/027235e7e59645ff9e16ea1c7f03acad)**
+2. Açılan ekranda **"Kestirmeyi Ekle"** butonuna bas.
+3. Ana ekrana basılı tutup **Düzenle → Araç Takımı Ekle → Kestirmeler** yolundan **KöşeAI Bilgi** butonunu ekle.
 
+## Her Yerde Seninle
+![Her Yerde Seninle](./resimler/kullanim.png)
 
-\## 🚀 Kurulum (10 Saniye)
-
-1\. Bu repoyu indir.
-
-2\. \*\*`koseai.pyw`\*\* dosyasına çift tıklayarak çalıştır.
-
-3\. Sağ üstteki \*\*`⚙`\*\* simgesine tıklayıp kullandığın AI sağlayıcısını ve API anahtarını gir (yerel Ollama için API Key alanını boş bırakabilirsin).
-
-
-
-\## 📄 Lisans
-
-MIT License
-
-
-
+## Sıkça Sorulan Sorular
+![Sıkça Sorulan Sorular](./resimler/sss.png)
