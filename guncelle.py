@@ -16,6 +16,33 @@ if os.path.exists(dosya_yolu):
             if s:
                 mevcut.add(s)
 
+# 1. Google'dan şu an aktif olan ve içerik üretebilen modelleri otomatik listele
+liste_url = f"https://generativelanguage.googleapis.com/v1beta/models?key={API_KEY}"
+with urllib.request.urlopen(liste_url) as resp:
+    modeller = json.loads(resp.read().decode("utf-8")).get("models", [])
+
+secilen_model = None
+# Öncelikle hızlı/ücretsiz 'flash' modellerini tercih et
+for m in modeller:
+    isim = m.get("name", "")
+    yontemler = m.get("supportedGenerationMethods", [])
+    if "generateContent" in yontemler and "flash" in isim.lower():
+        secilen_model = isim
+        break
+
+# Flash bulunamazsa içerik üreten ilk Gemini modelini al
+if not secilen_model:
+    for m in modeller:
+        isim = m.get("name", "")
+        if "generateContent" in m.get("supportedGenerationMethods", []):
+            secilen_model = isim
+            break
+
+if not secilen_model:
+    raise ValueError("API anahtarının erişebildiği uygun bir Gemini modeli bulunamadı.")
+
+print(f"Kullanılan model: {secilen_model}")
+
 prompt = """
 Türkçe olarak kısa, net, akılda kalıcı ve kesinlikle doğru 20 adet yeni bilgi yaz.
 Kategoriler: [Tarih], [İngilizce], [Genel Kültür], [KPSS], [Bilim]
@@ -26,7 +53,7 @@ Kurallar:
 - İngilizce kelimeler için format: [İngilizce] Kelime (türü): Türkçe anlamı.
 """
 
-url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={API_KEY}"
+url = f"https://generativelanguage.googleapis.com/v1beta/{secilen_model}:generateContent?key={API_KEY}"
 data = json.dumps({"contents": [{"parts": [{"text": prompt}]}]}).encode("utf-8")
 req = urllib.request.Request(url, data=data, headers={"Content-Type": "application/json"})
 
