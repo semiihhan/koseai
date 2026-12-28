@@ -16,30 +16,41 @@ if os.path.exists(dosya_yolu):
             if s:
                 mevcut.add(s)
 
-# 1. Google'dan şu an aktif olan ve içerik üretebilen modelleri otomatik listele
+# 1. Google'dan şu an aktif olan modelleri otomatik listele
 liste_url = f"https://generativelanguage.googleapis.com/v1beta/models?key={API_KEY}"
 with urllib.request.urlopen(liste_url) as resp:
     modeller = json.loads(resp.read().decode("utf-8")).get("models", [])
 
+haric_tut = ("tts", "audio", "image", "vision", "embedding", "live", "transcribe")
+
 secilen_model = None
-# Öncelikle hızlı/ücretsiz 'flash' modellerini tercih et
+# Öncelikle metin üreten hızlı/ücretsiz 'flash' modellerini tercih et
 for m in modeller:
     isim = m.get("name", "")
+    isim_kucuk = isim.lower()
     yontemler = m.get("supportedGenerationMethods", [])
-    if "generateContent" in yontemler and "flash" in isim.lower():
+    if (
+        "generateContent" in yontemler
+        and "flash" in isim_kucuk
+        and not any(x in isim_kucuk for x in haric_tut)
+    ):
         secilen_model = isim
         break
 
-# Flash bulunamazsa içerik üreten ilk Gemini modelini al
+# Flash bulunamazsa metin üreten ilk uygun modeli al
 if not secilen_model:
     for m in modeller:
         isim = m.get("name", "")
-        if "generateContent" in m.get("supportedGenerationMethods", []):
+        isim_kucuk = isim.lower()
+        if (
+            "generateContent" in m.get("supportedGenerationMethods", [])
+            and not any(x in isim_kucuk for x in haric_tut)
+        ):
             secilen_model = isim
             break
 
 if not secilen_model:
-    raise ValueError("API anahtarının erişebildiği uygun bir Gemini modeli bulunamadı.")
+    raise ValueError("API anahtarının erişebildiği uygun bir Gemini metin modeli bulunamadı.")
 
 print(f"Kullanılan model: {secilen_model}")
 
