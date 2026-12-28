@@ -1,0 +1,4 @@
+config.json
+bilgi_ilerleme.json
+__pycache__/
+*.pyc
