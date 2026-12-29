@@ -67,3 +67,22 @@
 [Bilim] İnsan vücudundaki en sert ve en dayanıklı doku kemikler değil, dişlerin dış yüzeyini kaplayan diş minesidir.
 [Bilim] Işık, boşlukta saniyede yaklaşık 300.000 kilometre hızla hareket eder ve evrendeki mutlak hız sınırıdır.
 [Bilim] Ahtapotların vücutlarında üç adet kalp bulunur ve kanları bakır içerikli hemosiyanin proteini nedeniyle mavi renktedir.
+[Tarih] Tarihte bilinen ilk yazılı antlaşma MÖ 1259 yılında Mısır ile Hititler arasında imzalanan Kadeş Antlaşması'dır.
+[Tarih] Osmanlı Devleti'nde yayımlanan ilk resmi gazete 1831 yılında basılan Takvim-i Vekayi'dir.
+[Tarih] Avrupa'da hareketli harflerle modern matbaayı geliştiren kişi Johannes Gutenberg'dir.
+[Tarih] Türkiye Cumhuriyeti'nin ilk başbakanı İsmet İnönü'dür.
+[İngilizce] Mitigate (fiil): Hafifletmek, etkisini azaltmak.
+[İngilizce] Obsolete (sıfat): Kullanımdan kalkmış, modası geçmiş.
+[İngilizce] Diligent (sıfat): Gayretli, çalışkan, özenli.
+[Genel Kültür] Dünyanın en derin tatlı su gölü 1642 metre derinliğiyle Rusya'daki Baykal Gölü'dür.
+[Genel Kültür] Satranç tahtasında toplam 64 kare ve oyun başında iki tarafın toplam 32 taşı bulunur.
+[Genel Kültür] Nobel ödüllerinin kurucusu olan Alfred Nobel, aynı zamanda dinamitin mucididir.
+[Genel Kültür] Venedik kenti birbirine köprülerle bağlı 118 ada üzerine kurulmuştur.
+[KPSS] 1982 Anayasası'na göre Türkiye Büyük Millet Meclisi'nin üye tam sayısı 600 milletvekilidir.
+[KPSS] Türkçenin bilinen ilk sözlüğü ve dil bilgisi kitabı Kaşgarlı Mahmud'un yazdığı Dîvânu Lugâti't-Türk'tür.
+[KPSS] Türkiye Cumhuriyeti'nin katıldığı ilk uluslararası örgüt 1932 yılında üye olunan Milletler Cemiyeti'dir.
+[KPSS] İstiklal Marşı'nın ilk bestesini Ali Rıfat Çağatay yapmış, günümüzdeki bestesini ise Osman Zeki Üngör hazırlamıştır.
+[Bilim] Işık boşlukta saniyede yaklaşık 300.000 kilometre hızla hareket eder.
+[Bilim] İnsan vücudundaki en sert madde dişlerin dış yüzeyini kaplayan diş minesidir.
+[Bilim] Güneş Sistemi'nin en sıcak gezegeni, yoğun sera gazı etkisi sebebiyle Merkür değil Venüs'tür.
+[Bilim] DNA'nın çift sarmal yapısı 1953 yılında James Watson ve Francis Crick tarafından keşfedilmiştir.
