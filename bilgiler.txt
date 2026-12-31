@@ -86,3 +86,20 @@
 [Bilim] İnsan vücudundaki en sert madde dişlerin dış yüzeyini kaplayan diş minesidir.
 [Bilim] Güneş Sistemi'nin en sıcak gezegeni, yoğun sera gazı etkisi sebebiyle Merkür değil Venüs'tür.
 [Bilim] DNA'nın çift sarmal yapısı 1953 yılında James Watson ve Francis Crick tarafından keşfedilmiştir.
+[Tarih] Tarihteki ilk yazılı barış antlaşması MÖ 1259 yılında Mısır ile Hititler arasında imzalanan Kadeş Antlaşması'dır.
+[Tarih] Osmanlı Devleti'nde ilk resmi gazete 1831 yılında yayımlanan Takvim-i Vekayi'dir.
+[Tarih] Magna Carta, 1215 yılında İngiltere Kralı Yurtsuz John'un yetkilerini kısıtlayan ilk belgedir.
+[Tarih] Türkiye Büyük Millet Meclisi ilk askeri ve siyasi başarısını Doğu Cephesi'nde Gümrü Antlaşması ile elde etmiştir.
+[İngilizce] Scrutinize (fiil): Dikkatle ve ayrıntılı incelemek.
+[İngilizce] Adversity (isim): Güçlük, sıkıntı, talihsizlik.
+[İngilizce] Diligent (sıfat): Çalışkan, gayretli, özenli.
+[Genel Kültür] Dünyanın yüzölçümü bakımından en büyük gölü Hazar Denizi'dir.
+[Genel Kültür] Mona Lisa tablosu Fransa'nın başkenti Paris'teki Louvre Müzesi'nde sergilenmektedir.
+[Genel Kültür] Dünyada anadil olarak en çok konuşulan dil standart Çincedir.
+[Genel Kültür] UNESCO Dünya Mirası Listesi'ne Türkiye'den giren ilk varlık Divriği Ulu Camii ve Darüşşifası'dır.
+[KPSS] 1982 Anayasası'na göre TBMM genel seçimleri ve Cumhurbaşkanlığı seçimleri beş yılda bir aynı gün yapılır.
+[KPSS] Türkiye Cumhuriyeti'nin ilk muhalefet partisi Terakkiperver Cumhuriyet Fırkası'dır.
+[KPSS] Türkiye'nin en yüksek noktası 5.137 metre yüksekliği ile Ağrı Dağı'nın zirvesidir.
+[Bilim] Işığın boşluktaki hızı saniyede yaklaşık 300.000 kilometredir.
+[Bilim] İnsan vücudundaki en sert doku diş minesidir.
+[Bilim] Güneş Sistemi'nin en sıcak gezegeni yoğun sera gazları nedeniyle Venüs'tür.
