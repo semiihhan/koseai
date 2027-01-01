@@ -103,3 +103,21 @@
 [Bilim] Işığın boşluktaki hızı saniyede yaklaşık 300.000 kilometredir.
 [Bilim] İnsan vücudundaki en sert doku diş minesidir.
 [Bilim] Güneş Sistemi'nin en sıcak gezegeni yoğun sera gazları nedeniyle Venüs'tür.
+[Tarih] Lidyalılar, tarihte madeni parayı ilk kez basan ve kullanan uygarlıktır.
+[Tarih] MÖ 1259'da imzalanan Kadeş Antlaşması, tarihin bilinen ilk yazılı barış antlaşmasıdır.
+[Tarih] Osmanlı Devleti'nin ilk resmi gazetesi 1831 yılında yayımlanmaya başlayan Takvim-i Vekayi'dir.
+[Tarih] Lozan Barış Antlaşması, 24 Temmuz 1923 tarihinde İsviçre'de imzalanmıştır.
+[İngilizce] Enhance (fiil): Geliştirmek, artırmak.
+[İngilizce] Scarcity (isim): Kıtlık, azlık.
+[İngilizce] Inevitably (zarf): Kaçınılmaz olarak.
+[Genel Kültür] Dünyanın en derin noktası, Pasifik Okyanusu'nda yer alan Mariana Çukuru'dur.
+[Genel Kültür] Yüzölçümü bakımından dünyanın en büyük ülkesi Rusya, en küçük devleti ise Vatikan'dır.
+[Genel Kültür] Nobel Ödülleri ilk kez 1901 yılında verilmeye başlanmıştır.
+[Genel Kültür] Dünyanın en uzun tatlı su nehri Afrika kıtasındaki Nil Nehri'dir.
+[KPSS] Türkiye'de TBMM seçimleri ve Cumhurbaşkanlığı seçimleri beş yılda bir aynı gün yapılır.
+[KPSS] Türkiye'nin yüzölçümü bakımından en büyük milli parkı Ağrı Dağı Milli Parkı'dır.
+[KPSS] Milli Mücadele'deki tüm cemiyetler Sivas Kongresi'nde tek çatı altında birleştirilmiştir.
+[KPSS] Sayıştay, TBMM adına kamu idarelerinin gelir ve giderlerini denetleyen mali yargı organıdır.
+[Bilim] Güneş Sistemi'ndeki en sıcak gezegen, yoğun sera etkisi nedeniyle Venüs'tür.
+[Bilim] DNA'nın çift sarmallı yapısı 1953 yılında James Watson ve Francis Crick tarafından keşfedilmiştir.
+[Bilim] İnsan vücudundaki en uzun ve en güçlü kemik uyluk kemiğidir.
