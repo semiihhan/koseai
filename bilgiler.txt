@@ -121,3 +121,20 @@
 [Bilim] Güneş Sistemi'ndeki en sıcak gezegen, yoğun sera etkisi nedeniyle Venüs'tür.
 [Bilim] DNA'nın çift sarmallı yapısı 1953 yılında James Watson ve Francis Crick tarafından keşfedilmiştir.
 [Bilim] İnsan vücudundaki en uzun ve en güçlü kemik uyluk kemiğidir.
+[Tarih] Lidyalılar, tarihte madeni parayı basarak ticarette takas usulüne son veren ilk uygarlıktır.
+[Tarih] Kadeş Antlaşması, Mısırlılar ile Hititler arasında imzalanan tarihin bilinen ilk yazılı barış antlaşmasıdır.
+[Tarih] Fatih Sultan Mehmet, 1453 yılında İstanbul'u fethederek Doğu Roma İmparatorluğu'na son vermiştir.
+[İngilizce] Resilient (sıfat): Zorluklara karşı dirençli, çabuk toparlanan.
+[İngilizce] Obsolete (sıfat): Kullanımdan kalkmış, modası geçmiş, çağdışı.
+[İngilizce] Persevere (fiil): Azimle sürdürmek, yılmamak.
+[Genel Kültür] Dünyanın bilinen en derin noktası Pasifik Okyanusu'nda yer alan Mariana Çukuru'dur.
+[Genel Kültür] Nobel Ödülleri, dinamitin mucidi olan İsveçli kimyager Alfred Nobel'in vasiyetiyle başlatılmıştır.
+[Genel Kültür] Özgün siyah rengini yetiştiği toprağın yapısından alan karagül yalnızca Şanlıurfa'nın Halfeti ilçesinde yetişir.
+[Genel Kültür] Satranç tahtasında hem kale gibi düz hem de fil gibi çapraz hareket edebilen en güçlü taş vezirdir.
+[KPSS] Türkiye'de cumhurbaşkanlığı ve TBMM genel seçimleri beş yılda bir aynı gün yapılır.
+[KPSS] Mehmet Akif Ersoy, yazdığı İstiklal Marşı'nı kahraman Türk ordusuna ithaf etmiştir.
+[KPSS] Türkiye Cumhuriyeti'nin ilk kadın başbakanı 1993 yılında göreve gelen Tansu Çiller'dir.
+[Bilim] Işık hızı boşlukta saniyede yaklaşık 300.000 kilometre yol alır.
+[Bilim] İnsan vücudundaki en sert doku kemik değil, dişin dış yüzeyini kaplayan diş minesidir.
+[Bilim] Güneş Sistemi'nin bilinen en yüksek dağı ve yanardağı Mars gezegeninde bulunan Olympus Mons'tur.
+[Bilim] Periyodik tabloda 1 numaralı atom numarasına sahip hidrojen, evrende en bol bulunan elementtir.
